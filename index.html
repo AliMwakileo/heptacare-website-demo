@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heptacare Pharmacy | Ongata Rongai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">+</span>
+        <div>
+          <span class="brand-name">HEPTACARE</span>
+          <span class="brand-sub">Pharmacy • Ongata Rongai</span>
+        </div>
+      </a>
+      <a href="tel:+254793477220" class="btn btn-sm btn-outline">Call Now</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div id="statusBadge" class="status-badge">
+          <span class="status-dot"></span>
+          <span id="statusText">Checking hours...</span>
+        </div>
+
+        <h1>Trusted, Affordable Care Along Magadi Road.</h1>
+        <p class="hero-copy">
+          Walk in for genuine medications, clear pharmacist guidance, and fast stock checks—conveniently located at
+          <strong>OLA Energy Service Station, Riverside Business Complex</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="https://wa.me/254793477220?text=Hello%20Heptacare%20Pharmacy%2C%20I%20would%20like%20to%20check%20medicine%20availability."
+            target="_blank"
+            rel="noopener"
+            class="btn btn-primary"
+          >
+            Ask on WhatsApp
+          </a>
+          <a href="#stock-check" class="btn btn-secondary">Check Stock</a>
+        </div>
+
+        <div class="trust-strip">
+          <div class="trust-item">
+            <strong>4.9 ★</strong>
+            <span>Google Rating</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <strong>OLA Energy</strong>
+            <span>Riverside Complex</span>
+          </div>
+          <div class="trust-divider"></div>
+          <div class="trust-item">
+            <strong>Fair Prices</strong>
+            <span>Genuine Stock</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive WhatsApp Stock Check -->
+    <section id="stock-check" class="section">
+      <div class="container">
+        <div class="card card-accent">
+          <span class="eyebrow">Skip the Trip</span>
+          <h2>Quick Medicine &amp; Price Inquiry</h2>
+          <p class="muted">
+            Type what you need below and send it straight to our counter on WhatsApp to confirm availability before coming over.
+          </p>
+
+          <form id="whatsappForm" class="stock-form">
+            <label for="medInput" class="sr-only">Medicine or item name</label>
+            <input
+              type="text"
+              id="medInput"
+              placeholder="e.g. Amoxicillin 500mg, BP monitor, baby formula..."
+              required
+            />
+            <button type="submit" class="btn btn-primary btn-block">
+              Send Inquiry on WhatsApp
+            </button>
+          </form>
+
+          <div class="chip-row">
+            <span class="chip-label">Quick fill:</span>
+            <button type="button" class="chip" data-item="Prescription refill check">Prescription refill</button>
+            <button type="button" class="chip" data-item="Pain & fever relief">Pain &amp; fever</button>
+            <button type="button" class="chip" data-item="Blood pressure check">BP check</button>
+            <button type="button" class="chip" data-item="Mother & baby essentials">Mother &amp; baby</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt">
+      <div class="container">
+        <span class="eyebrow">How We Help</span>
+        <h2>Pharmacy Services</h2>
+        <div class="grid">
+          <article class="service-card">
+            <h3>Prescription Dispensing</h3>
+            <p>Accurate dispensing with clear instructions on dosage, timing, and potential side effects.</p>
+          </article>
+          <article class="service-card">
+            <h3>Over-the-Counter Care</h3>
+            <p>Affordable remedies for colds, allergies, stomach discomfort, skin care, and first aid.</p>
+          </article>
+          <article class="service-card">
+            <h3>Pharmacist Consultation</h3>
+            <p>Approachable, one-on-one guidance to help you choose safe and effective options.</p>
+          </article>
+          <article class="service-card">
+            <h3>Wellness &amp; Daily Health</h3>
+            <p>Vitamins, supplements, maternal &amp; child health products, and basic health checks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section">
+      <div class="container">
+        <span class="eyebrow">Community Feedback</span>
+        <h2>Why Rongai Residents Choose Us</h2>
+        <div class="reviews">
+          <blockquote class="review-card">
+            <p>“Very helpful staff who take time to explain how to take your medication and possible side effects.”</p>
+            <footer>★★★★★ • Verified Local Customer</footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <p>“Affordable medications and great customer service right along Magadi Road.”</p>
+            <footer>★★★★★ • Verified Local Customer</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Location -->
+    <section id="location" class="section section-alt">
+      <div class="container">
+        <div class="card">
+          <span class="eyebrow">Visit Us</span>
+          <h2>Opening Hours &amp; Landmark</h2>
+          <p class="address">
+            <strong>OLA Energy Service Station</strong><br />
+            Riverside Business Complex, Magadi Road, Ongata Rongai
+          </p>
+
+          <table class="hours-table" aria-label="Opening hours">
+            <tbody>
+              <tr data-days="1,2,3,4,5">
+                <td>Monday – Friday</td>
+                <td>8:00 AM – 8:30 PM</td>
+              </tr>
+              <tr data-days="6">
+                <td>Saturday</td>
+                <td>8:30 AM – 8:00 PM</td>
+              </tr>
+              <tr data-days="0">
+                <td>Sunday</td>
+                <td>Closed</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="location-actions">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=HEPTACARE+PHARMACY+Ongata+Rongai"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-primary btn-block"
+            >
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>HEPTACARE PHARMACY</strong> • Ongata Rongai</p>
+      <p class="muted">Phone / WhatsApp: <a href="tel:+254793477220">0793 477220</a></p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <nav class="mobile-bar" aria-label="Quick contact actions">
+    <a href="tel:+254793477220" class="mobile-bar-btn">Call</a>
+    <a
+      href="https://wa.me/254793477220?text=Hello%20Heptacare%20Pharmacy%2C%20I%20have%20an%20inquiry."
+      target="_blank"
+      rel="noopener"
+      class="mobile-bar-btn mobile-bar-primary"
+    >
+      WhatsApp
+    </a>
+    <a
+      href="https://www.google.com/maps/search/?api=1&query=HEPTACARE+PHARMACY+Ongata+Rongai"
+      target="_blank"
+      rel="noopener"
+      class="mobile-bar-btn"
+    >
+      Directions
+    </a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
